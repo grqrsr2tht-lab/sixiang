@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: url("pig.gif") center / cover no-repeat fixed;
+    /* 专属可爱圆润字体 */
+    font-family: "汉仪圆圆体", "方正软圆", "幼圆", "苹方", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.box{
+    background: rgba(255,255,255,0.85);
+    padding: 45px 60px;
+    border-radius: 50px;
+    box-shadow: 0 0 30px #ffc8dd;
+    text-align: center;
+    backdrop-filter: blur(6px);
+}
+
+h1{
+    font-size: 44px;
+    color: #ff4d7f;
+    margin-bottom: 15px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+p{
+    font-size: 22px;
+    color: #ff7b9c;
+    letter-spacing: 1px;
+}
+
+.love-item{
+    position: fixed;
+    top: -30px;
+    font-size: 24px;
+    pointer-events: none;
+    animation: fall linear infinite;
+}
+
+@keyframes fall{
+    0%{
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+    }
+    100%{
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
